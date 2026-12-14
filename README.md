@@ -1,4 +1,4 @@
-<h1 align="center">Maxim Kuchin — whaily_ovens</h1>
+<h1 align="center">Maxim — whaily_ovens</h1>
 
 <p align="center">
   Aspiring offensive-security specialist · web pentesting &amp; security tooling<br>
