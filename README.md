@@ -22,7 +22,7 @@ I'm a first-year cybersecurity student at **Peter the Great St. Petersburg Polyt
 - 🔭 **Currently:** PortSwigger Web Security Academy — SQL injection, XSS (reflected / stored / DOM), filter &amp; WAF bypass
 - 🛠️ **Toolbox:** Python, C/C++, Burp Suite, Kali Linux, Git
 - 🎯 **Goal:** security internship → pentester / AppSec
-- 📫 **Reach me:** [Telegram @whaily_ovens](https://t.me/whaily_ovens)
+- 📫 **Reach me:** [Telegram @whaily_ovens](https://t.me/ovens_mgmt)
 
 ---
 
